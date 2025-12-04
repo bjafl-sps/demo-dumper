@@ -1,0 +1,101 @@
+Production Date,Land Class,Land Category,State,County,FIPS Code,Offshore Region,Commodity,Disposition Code,Disposition Description,Volume
+01/01/2015,Federal,Offshore,,,,Offshore Alaska,Gas (Mcf),1,Sales-Royalty Due-MEASURED,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),1,Sales-Royalty Due-MEASURED,"14,508,756"
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Gas (Mcf),1,Sales-Royalty Due-MEASURED,"1,207,520"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),4,Sales-Royalty Due-Not Measured,"487,324"
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Gas (Mcf),4,Sales-Royalty Due-Not Measured,"114,808"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),5,"Sales-Royalty Not Due, Recovered Injection-MEASURED","1,160"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),7,Condensate Sales-Royalty Due-MEASURED,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),9,Sales-Royalty Not Due-MEASURED,"19,200,237"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),10,Produced into Inventory Prior to Sales,0
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Gas (Mcf),10,Produced into Inventory Prior to Sales,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),11,Transferred to Facility,"62,886,995"
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Gas (Mcf),11,Transferred to Facility,"215,315"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),12,Transferred to Facility-Returned to L/A,"1,183,124"
+01/01/2015,Federal,Offshore,,,,Offshore Alaska,Gas (Mcf),13,Transferred from Facility,"-303,833"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),13,Transferred from Facility,"-48,129"
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Gas (Mcf),13,Transferred from Facility,0
+01/01/2015,Federal,Offshore,,,,Offshore Alaska,Gas (Mcf),14,Injected on L/A,"3,073,667"
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Gas (Mcf),14,Injected on L/A,"444,968"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),15,Sales-Buy-Back-Measured-Royalty Not Due,"425,429"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),16,Pipeline Drip/Retrograde Scrubber Production,0
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Gas (Mcf),16,Pipeline Drip/Retrograde Scrubber Production,0
+01/01/2015,Federal,Offshore,,,,Offshore Alaska,Gas (Mcf),17,Water Injected/Transferred Off-L/A,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),17,Water Injected/Transferred Off-L/A,0
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Gas (Mcf),17,Water Injected/Transferred Off-L/A,0
+01/01/2015,Federal,Offshore,,,,Offshore Alaska,Gas (Mcf),20,Used on L/A-Native Production Only,"92,543"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),20,Used on L/A-Native Production Only,"8,181,834"
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Gas (Mcf),20,Used on L/A-Native Production Only,"661,340"
+01/01/2015,Federal,Offshore,,,,Offshore Alaska,Gas (Mcf),21,Flared Oil Well Gas - Royalty Not Due,"1,109"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),21,Flared Oil Well Gas - Royalty Not Due,"884,593"
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Gas (Mcf),21,Flared Oil Well Gas - Royalty Not Due,"17,892"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),22,Flared Gas Well Gas - Royalty Not Due,"54,230"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),25,Buy-Back Purchased for L/A Use,"-662,786"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),26,Buy-Back-Used on L/A,"237,356"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),27,Water Disposal-Other than Injected/Transferred,0
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Gas (Mcf),27,Water Disposal-Other than Injected/Transferred,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),29,Waste Oil/Slop Oil,0
+01/01/2015,Federal,Offshore,,,,Offshore Alaska,Gas (Mcf),42,Differences/Adjustments,"149,109"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),42,Differences/Adjustments,"-34,546"
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Gas (Mcf),42,Differences/Adjustments,"38,469"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),43,Sales-Royalty Not Due-FMP Not Assigned,0
+01/01/2015,Federal,Offshore,,,,Offshore Alaska,Gas (Mcf),61,Vented Oil Well Gas - Royalty Not Due,937
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),61,Vented Oil Well Gas - Royalty Not Due,"196,825"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Gas (Mcf),62,Vented Gas Well Gas - Royalty Not Due,"152,024"
+01/01/2015,Federal,Offshore,,,,Offshore Alaska,Oil (bbl),1,Sales-Royalty Due-MEASURED,"54,848"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),1,Sales-Royalty Due-MEASURED,"34,110,265"
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Oil (bbl),1,Sales-Royalty Due-MEASURED,"71,204"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),4,Sales-Royalty Due-Not Measured,"3,278"
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Oil (bbl),4,Sales-Royalty Due-Not Measured,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),5,"Sales-Royalty Not Due, Recovered Injection-MEASURED",0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),7,Condensate Sales-Royalty Due-MEASURED,"214,350"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),9,Sales-Royalty Not Due-MEASURED,"8,492,935"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),10,Produced into Inventory Prior to Sales,"2,192,988"
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Oil (bbl),10,Produced into Inventory Prior to Sales,"1,566,344"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),11,Transferred to Facility,95
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Oil (bbl),11,Transferred to Facility,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),12,Transferred to Facility-Returned to L/A,0
+01/01/2015,Federal,Offshore,,,,Offshore Alaska,Oil (bbl),13,Transferred from Facility,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),13,Transferred from Facility,"-50,400"
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Oil (bbl),13,Transferred from Facility,"-5,244"
+01/01/2015,Federal,Offshore,,,,Offshore Alaska,Oil (bbl),14,Injected on L/A,0
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Oil (bbl),14,Injected on L/A,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),15,Sales-Buy-Back-Measured-Royalty Not Due,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),16,Pipeline Drip/Retrograde Scrubber Production,"43,202"
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Oil (bbl),16,Pipeline Drip/Retrograde Scrubber Production,"5,244"
+01/01/2015,Federal,Offshore,,,,Offshore Alaska,Oil (bbl),17,Water Injected/Transferred Off-L/A,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),17,Water Injected/Transferred Off-L/A,0
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Oil (bbl),17,Water Injected/Transferred Off-L/A,0
+01/01/2015,Federal,Offshore,,,,Offshore Alaska,Oil (bbl),20,Used on L/A-Native Production Only,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),20,Used on L/A-Native Production Only,0
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Oil (bbl),20,Used on L/A-Native Production Only,0
+01/01/2015,Federal,Offshore,,,,Offshore Alaska,Oil (bbl),21,Flared Oil Well Gas - Royalty Not Due,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),21,Flared Oil Well Gas - Royalty Not Due,0
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Oil (bbl),21,Flared Oil Well Gas - Royalty Not Due,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),22,Flared Gas Well Gas - Royalty Not Due,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),25,Buy-Back Purchased for L/A Use,"-3,581"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),26,Buy-Back-Used on L/A,"3,581"
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),27,Water Disposal-Other than Injected/Transferred,0
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Oil (bbl),27,Water Disposal-Other than Injected/Transferred,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),29,Waste Oil/Slop Oil,"1,397"
+01/01/2015,Federal,Offshore,,,,Offshore Alaska,Oil (bbl),42,Differences/Adjustments,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),42,Differences/Adjustments,-177
+01/01/2015,Federal,Offshore,,,,Offshore Pacific,Oil (bbl),42,Differences/Adjustments,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),43,Sales-Royalty Not Due-FMP Not Assigned,"4,099"
+01/01/2015,Federal,Offshore,,,,Offshore Alaska,Oil (bbl),61,Vented Oil Well Gas - Royalty Not Due,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),61,Vented Oil Well Gas - Royalty Not Due,0
+01/01/2015,Federal,Offshore,,,,Offshore Gulf,Oil (bbl),62,Vented Gas Well Gas - Royalty Not Due,0
+01/01/2015,Federal,Onshore,AK,Kenai (Post),2122.0,,Gas (Mcf),1,Sales-Royalty Due-MEASURED,"517,601"
+01/01/2015,Federal,Onshore,AK,Tyonek,2122.0,,Gas (Mcf),1,Sales-Royalty Due-MEASURED,"542,301"
+01/01/2015,Federal,Onshore,AL,Tuscaloosa,1125.0,,Gas (Mcf),1,Sales-Royalty Due-MEASURED,"31,860"
+01/01/2015,Federal,Onshore,AR,Cleburne,5023.0,,Gas (Mcf),1,Sales-Royalty Due-MEASURED,"102,007"
+01/01/2015,Federal,Onshore,AR,Conway,5029.0,,Gas (Mcf),1,Sales-Royalty Due-MEASURED,"146,850"
+01/01/2015,Federal,Onshore,AR,Crawford,5033.0,,Gas (Mcf),1,Sales-Royalty Due-MEASURED,"7,802"
+01/01/2015,Federal,Onshore,AR,Faulkner,5045.0,,Gas (Mcf),1,Sales-Royalty Due-MEASURED,"64,137"
+01/01/2015,Federal,Onshore,AR,Franklin,5047.0,,Gas (Mcf),1,Sales-Royalty Due-MEASURED,"10,648"
+01/01/2015,Federal,Onshore,AR,Johnson,5071.0,,Gas (Mcf),1,Sales-Royalty Due-MEASURED,"27,117"
+01/01/2015,Federal,Onshore,AR,Logan,5083.0,,Gas (Mcf),1,Sales-Royalty Due-MEASURED,"302,347"
+01/01/2015,Federal,Onshore,AR,Pope,5115.0,,Gas (Mcf),1,Sales-Royalty Due-MEASURED,"11,267"
+01/01/2015,Federal,Onshore,AR,Sebastian,5131.0,,Gas (Mcf),1,Sales-Royalty Due-MEASURED,"211,689"
+01/01/2015,Federal,Onshore,AR,Sharp,5135.0,,Gas (Mcf),1,Sales-Royalty Due-MEASURED,"2,178"
+01/01/2015,Federal,Onshore,AR,Van Buren,5141.0,,Gas (Mcf),1,Sales-Royalty Due-MEASURED,"174,497"
